@@ -1,0 +1,611 @@
+﻿customer_id,customer_name,city,state,registration_date
+1,Diego Silva,Vitoria,ES,2026-02-27
+2,Melissa Oliveira,Vitoria,ES,2025-04-24
+3,Renata Silva,Cascavel,PR,2025-02-23
+4,Olivia Almeida,Londrina,PR,2026-07-16
+5,Nicolas Gomes,Caucaia,CE,2023-07-24
+6,Carla Barbosa,Petropolis,RJ,2022-07-18
+7,Melissa Moura,Sao Paulo,SP,2025-01-03
+8,Joao Martins,Goiania,GO,2025-03-28
+9,Carla Ferreira,Blumenau,SC,2022-07-26
+10,Lucas Martins,Belo Horizonte,MG,2023-03-06
+11,Aline Lima,Brasilia,DF,2024-12-29
+12,Aline Ferreira,Florianopolis,SC,2025-11-03
+13,Bruno Gomes,Maringa,PR,2024-04-01
+14,Aline Araujo,Londrina,PR,2024-03-21
+15,Eduarda Ferreira,Chapeco,SC,2026-03-06
+16,Mariana Martins,Brasilia,DF,2023-03-26
+17,Enrique Santos,Macae,RJ,2022-08-13
+18,Carla Barbosa,Brasilia,DF,2024-02-21
+19,Ana Souza,Anapolis,GO,2025-10-28
+20,Joao Cardoso,Petropolis,RJ,2022-11-20
+21,Enrique Lima,Anapolis,GO,2024-11-05
+22,Renata Costa,Vitoria,ES,2022-11-10
+23,Karina Araujo,Brasilia,DF,2022-02-09
+24,Bruno Ferreira,Cascavel,PR,2025-03-07
+25,Enrique Pereira,Niteroi,RJ,2022-09-20
+26,Renata Cardoso,Joinville,SC,2023-03-10
+27,Joao Barbosa,Caucaia,CE,2025-10-07
+28,Henrique Ferreira,Niteroi,RJ,2022-05-12
+29,Henrique Silva,Brasilia,DF,2022-05-26
+30,Karina Oliveira,Campinas,SP,2024-11-18
+31,Eduarda Araujo,Goiania,GO,2023-05-13
+32,Diego Cardoso,Rio de Janeiro,RJ,2023-12-27
+33,Aline Souza,Vitoria,ES,2022-05-05
+34,Gabriela Costa,Maringa,PR,2025-01-03
+35,Henrique Oliveira,Recife,PE,2024-06-26
+36,Aline Silva,Campinas,SP,2022-07-11
+37,Pedro Araujo,Salvador,BA,2023-03-14
+38,Ana Barbosa,Feira de Santana,BA,2023-06-28
+39,Rafael Araujo,Salvador,BA,2022-11-14
+40,Melissa Santos,Brasilia,DF,2026-03-12
+41,Renata Lima,Goiania,GO,2022-04-27
+42,Yuri Oliveira,Volta Redonda,RJ,2025-10-14
+43,Vanessa Santos,Maringa,PR,2025-06-22
+44,Gabriela Gomes,Blumenau,SC,2023-05-04
+45,Karina Oliveira,Recife,PE,2022-01-20
+46,Tiago Costa,Rio de Janeiro,RJ,2024-11-02
+47,Lucas Ribeiro,Maringa,PR,2022-11-20
+48,Aline Silva,Brasilia,DF,2025-09-29
+49,Isabela Souza,Contagem,MG,2022-08-08
+50,Gabriela Gomes,Brasilia,DF,2023-02-21
+51,Bruno Oliveira,Florianopolis,SC,2025-07-23
+52,Enrique Pereira,Pelotas,,2025-07-28
+53,Rafael Cardoso,Goiania,GO,22/02/2025
+54,Bruno Martins,Goiania,GO,2025-04-07
+55,Lucas Santos,Florianopolis,SC,2024-01-03
+56,Enrique Cardoso,Caxias do Sul,RS,2025-06-25
+57,Felipe Cardoso,Juiz de Fora,MG,2022-02-20
+58,Melissa Ferreira,Vila Velha,ES,2023-07-01
+59,Pedro Ferreira,Santos,SP,2023-02-13
+60,Henrique Silva,Curitiba,PR,2025-09-13
+61,Lucas Barbosa,Florianopolis,SC,2025-10-23
+62,Isabela Lima,Rio de Janeiro,RJ,2025-04-04
+63,Nicolas Martins,Brasilia,DF,2026-02-01
+64,Vanessa Costa,Vitoria da Conquista,BA,06/06/2023
+65,Matheus Costa,Anapolis,GO,2024-01-16
+66,Karina Souza,Brasilia,DF,2026-01-14
+67,Mariana Ribeiro,Pelotas,RS,2025-02-09
+68,Melissa Lima,Vitoria,ES,2025-06-14
+69,Joao Costa,Blumenau,SC,2024-05-30
+70,Olivia Moura,Caruaru,PE,2025-10-15
+71,Matheus Oliveira,Contagem,MG,2023-08-05
+72,Enrique Ferreira,Niteroi,RJ,2025-10-09
+73,Bruno Ferreira,Ribeirao Preto,SP,2024-08-31
+74,Aline Costa,Salvador,BA,2026-01-11
+75,Aline Silva,Juiz de Fora,MG,2026-03-18
+76,Felipe Moura,Curitiba,PR,2022-04-13
+77,Eduarda Moura,Olinda,,2025-09-29
+78,Yuri Cardoso,Olinda,PE,2025-01-27
+79,Isabela Ferreira,Olinda,PE,2025-07-29
+80,Henrique Almeida,Vila Velha,ES,19/06/2024
+81,  KARINA OLIVEIRA  ,Caxias do Sul,RS,2022-10-11
+82,Gabriela Oliveira,Caucaia,CE,2024-04-29
+83,Gabriela Cardoso,Sao Paulo,SP,2024-03-08
+84,Mariana Araujo,Brasilia,DF,2022-01-13
+85,Tiago Ferreira,Salvador,BA,2024-09-26
+86,Karina Barbosa,Salvador,BA,2026-01-23
+87,Tiago Silva,Brasilia,DF,2024-03-17
+88,Nicolas Pereira,Vila Velha,ES,2024-08-03
+89,Olivia Gomes,Cascavel,PR,2023-11-23
+90,Carla Araujo,Blumenau,SC,2022-02-09
+91,  ALINE OLIVEIRA  ,Curitiba,PR,2026-05-19
+92,Gabriela Silva,Curitiba,PR,2025-06-26
+93,Gabriela Moura,Brasilia,DF,2025-12-03
+94,Joao Souza,Juiz de Fora,MG,31/03/2025
+95,Rafael Costa,Salvador,BA,2022-06-05
+96,Rafael Ribeiro,Volta Redonda,RJ,2025-11-02
+97,Lucas Cardoso,Santos,SP,2025-09-16
+98,Nicolas Araujo,Ribeirao Preto,SP,2022-08-05
+99,Eduarda Cardoso,Caucaia,CE,2022-12-27
+100,Tiago Araujo,Brasilia,DF,2024-08-10
+101,Henrique Oliveira,Pelotas,RS,2023-07-26
+102,Yuri Barbosa,Brasilia,DF,20/11/2023
+103,Gabriela Martins,Caruaru,PE,2026-06-22
+104,Isabela Silva,Caucaia,CE,2024-11-24
+105,Tiago Ferreira,Olinda,PE,2025-11-15
+106,Carla Ribeiro,Sorocaba,SP,2023-03-30
+107,Pedro Martins,Canoas,RS,2024-05-21
+108,Olivia Almeida,Fortaleza,CE,2023-09-20
+109,Diego Lima,Canoas,RS,2023-01-28
+110,Gabriela Ribeiro,Volta Redonda,RJ,2023-04-11
+111,Isabela Santos,Uberlandia,MG,2022-04-22
+112,Enrique Araujo,Vila Velha,ES,2022-07-30
+113,Olivia Gomes,Olinda,PE,2023-01-13
+114,Carla Barbosa,Rio de Janeiro,RJ,04/10/2024
+115,Eduarda Ribeiro,Juiz de Fora,MG,2022-06-24
+116,Yuri Ferreira,Brasilia,DF,2026-05-08
+117,Vanessa Cardoso,Florianopolis,SC,2023-09-18
+118,Aline Costa,Londrina,PR,2023-06-26
+119,Carla Lima,Anapolis,GO,2022-01-06
+120,Bruno Ferreira,Chapeco,SC,2023-08-14
+121,Matheus Ferreira,Niteroi,RJ,2023-06-26
+122,Diego Ferreira,Salvador,BA,2025-08-19
+123,Bruno Lima,Volta Redonda,RJ,2026-06-12
+124,Olivia Souza,Blumenau,SC,2024-08-17
+125,Tiago Araujo,Anapolis,GO,2024-06-15
+126,Karina Almeida,Fortaleza,CE,2022-02-22
+127,Isabela Santos,Vila Velha,ES,2026-04-12
+128,Felipe Cardoso,Chapeco,SC,2025-07-24
+129,Nicolas Gomes,Canoas,RS,2023-10-20
+130,Rafael Araujo,Vitoria da Conquista,BA,2023-08-14
+131,Olivia Oliveira,Ribeirao Preto,SP,2023-10-07
+132,Ana Moura,Anapolis,GO,26/04/2024
+133,Olivia Santos,Vila Velha,ES,2023-02-21
+134,Rafael Araujo,Recife,PE,06/09/2022
+135,Felipe Ribeiro,Fortaleza,CE,02/02/2025
+136,Olivia Souza,Petropolis,RJ,2025-08-19
+137,Rafael Almeida,Goiania,GO,2024-04-30
+138,Tiago Pereira,Caruaru,PE,2024-02-25
+139,Carla Almeida,Betim,MG,2026-05-02
+140,Ana Ribeiro,Chapeco,SC,2026-01-26
+141,Olivia Araujo,Juiz de Fora,MG,2023-12-08
+142,Karina Costa,Olinda,PE,2025-11-29
+143,Karina Araujo,Campinas,SP,2025-12-15
+144,Bruno Pereira,Recife,PE,2024-10-25
+145,Diego Moura,Caruaru,PE,2022-02-01
+146,Carla Araujo,Juiz de Fora,MG,2026-05-20
+147,Carla Gomes,Vila Velha,ES,2025-10-13
+148,Rafael Araujo,Vila Velha,ES,13/01/2025
+149,Melissa Oliveira,Curitiba,PR,2024-06-07
+150,Felipe Ribeiro,Olinda,PE,01/03/2022
+151,Lucas Cardoso,Caxias do Sul,RS,2022-10-26
+152,Felipe Oliveira,Uberlandia,MG,2025-06-02
+153,Vanessa Pereira,Olinda,PE,2023-04-21
+154,Ana Moura,Vila Velha,ES,2023-08-13
+155,Vanessa Ribeiro,Pelotas,RS,2025-08-01
+156,Gabriela Barbosa,Blumenau,SC,2024-09-16
+157,Joao Ribeiro,Brasilia,DF,2022-02-14
+158,Vanessa Santos,Santos,SP,2025-05-26
+159,Yuri Martins,Londrina,PR,2023-03-25
+160,Diego Santos,Vila Velha,ES,2023-09-25
+161,Eduarda Oliveira,Fortaleza,CE,2023-08-28
+162,Tiago Martins,Uberlandia,MG,2024-12-23
+163,Pedro Ribeiro,Chapeco,SC,2026-03-09
+164,Eduarda Ferreira,Volta Redonda,RJ,2025-10-17
+165,Carla Barbosa,Canoas,RS,2022-01-29
+166,Melissa Almeida,Vila Velha,ES,2025-04-12
+167,Matheus Ferreira,Volta Redonda,RJ,23/08/2024
+168,Yuri Ferreira,Canoas,RS,19/08/2025
+169,Nicolas Souza,Vila Velha,ES,14/10/2022
+170,Diego Ferreira,Volta Redonda,RJ,2025-01-05
+171,Vanessa Pereira,Vitoria da Conquista,BA,2024-04-29
+172,Isabela Santos,Salvador,BA,2025-11-14
+173,Diego Martins,Porto Alegre,RS,2025-01-20
+174,Isabela Costa,Salvador,BA,2022-09-08
+175,Gabriela Silva,Vitoria,ES,2022-04-14
+176,Gabriela Oliveira,Brasilia,DF,2026-04-17
+177,Enrique Pereira,Caxias do Sul,RS,31/02/2024
+178,Tiago Almeida,Belo Horizonte,MG,2026-06-24
+179,Ana Martins,Belo Horizonte,MG,2026-06-06
+180,Isabela Santos,Belo Horizonte,MG,2022-09-17
+181,Olivia Martins,Recife,PE,2024-11-17
+182,Bruno Ribeiro,Brasilia,DF,2024-07-27
+183,Nicolas Souza,Salvador,BA,2024-10-01
+184,Yuri Pereira,Canoas,RS,2022-05-15
+185,Yuri Ribeiro,Vitoria da Conquista,BA,2024-07-18
+186,Aline Costa,Petropolis,RJ,2024-05-30
+187,Mariana Cardoso,Caruaru,PE,2026-02-03
+188,Lucas Pereira,Florianopolis,SC,2025-11-07
+189,Nicolas Souza,Volta Redonda,RJ,2026-03-05
+190,Vanessa Gomes,Ribeirao Preto,SP,2025-10-04
+191,Bruno Ribeiro,Fortaleza,CE,2025-05-14
+192,Matheus Araujo,Betim,MG,2023-04-05
+193,Diego Almeida,Porto Alegre,RS,2025-03-21
+194,Matheus Almeida,Brasilia,DF,2022-03-01
+195,Lucas Silva,Pelotas,RS,2023-01-07
+196,Eduarda Silva,Macae,RJ,2022-07-07
+197,Karina Lima,Caruaru,PE,2024-01-28
+198,Carla Santos,Brasilia,DF,2022-11-15
+199,Olivia Cardoso,Joinville,SC,2024-09-21
+200,Diego Martins,Anapolis,GO,2024-05-30
+201,Matheus Ribeiro,Goiania,GO,2022-04-04
+202,Gabriela Ribeiro,Santos,SP,2023-03-09
+203,Diego Silva,Pelotas,RS,2024-10-15
+204,Rafael Ferreira,Anapolis,GO,2024-10-21
+205,Mariana Santos,Petropolis,RJ,12/06/2024
+206,Nicolas Barbosa,Brasilia,DF,2025-12-24
+207,Karina Lima,Santos,SP,2026-06-30
+208,Nicolas Souza,Rio de Janeiro,RJ,2023-05-14
+209,Joao Gomes,Vitoria da Conquista,BA,2023-03-30
+210,Diego Costa,Vitoria,ES,2026-05-09
+211,Diego Pereira,Curitiba,PR,2023-06-09
+212,Enrique Araujo,Juiz de Fora,MG,2024-08-08
+213,Vanessa Gomes,Vila Velha,ES,2025-07-08
+214,Aline Ribeiro,Caruaru,PE,2026-06-19
+215,Joao Moura,Petropolis,RJ,14/07/2024
+216,Aline Oliveira,Volta Redonda,RJ,2025-06-13
+217,Melissa Santos,Goiania,GO,2024-07-10
+218,Yuri Araujo,Porto Alegre,RS,2024-10-23
+219,Rafael Oliveira,Pelotas,RS,2024-10-30
+220,Renata Lima,Olinda,PE,2024-01-16
+221,Matheus Santos,Canoas,RS,2026-06-05
+222,Tiago Barbosa,Volta Redonda,RJ,2023-08-05
+223,Karina Oliveira,Contagem,MG,2025-04-08
+224,Rafael Barbosa,Vila Velha,ES,2022-09-22
+225,Mariana Gomes,Goiania,GO,2026-07-24
+226,Matheus Cardoso,Vitoria,ES,2024-11-07
+227,Karina Araujo,Curitiba,PR,2023-01-29
+228,Diego Santos,Joinville,SC,2025-09-17
+229,Mariana Pereira,Brasilia,,2022-11-29
+230,Olivia Santos,Caucaia,CE,2024-04-21
+231,Joao Moura,Brasilia,DF,2023-04-25
+232,Lucas Moura,Cascavel,PR,2024-08-03
+233,Gabriela Pereira,Contagem,MG,28/05/2023
+234,Diego Souza,Anapolis,GO,2023-08-07
+235,Eduarda Cardoso,Anapolis,GO,2022-07-07
+236,Ana Cardoso,Pelotas,RS,2022-04-20
+237,Lucas Ferreira,Petropolis,RJ,2022-02-27
+238,Eduarda Santos,Uberlandia,MG,2023-08-11
+239,Pedro Moura,Caucaia,CE,14/06/2025
+240,Eduarda Cardoso,Curitiba,PR,2022-08-16
+241,  HENRIQUE CARDOSO  ,Sao Paulo,SP,2025-08-01
+242,Yuri Silva,Recife,PE,2025-07-18
+243,Nicolas Silva,Joinville,SC,2025-06-13
+244,Matheus Oliveira,Vitoria,ES,2024-12-08
+245,Pedro Santos,Vitoria da Conquista,BA,2025-07-25
+246,Lucas Oliveira,Sao Paulo,SP,2023-12-08
+247,Melissa Gomes,Brasilia,,01/10/2022
+248,Olivia Araujo,Vila Velha,ES,2025-07-17
+249,Joao Costa,Santos,SP,2022-03-31
+250,Renata Barbosa,Joinville,SC,2026-07-28
+251,Lucas Santos,Blumenau,SC,2025-09-04
+252,Mariana Moura,Vitoria da Conquista,BA,2024-03-02
+253,Lucas Almeida,Olinda,PE,2026-06-29
+254,Felipe Ribeiro,Brasilia,DF,2023-10-20
+255,Olivia Cardoso,Florianopolis,SC,2022-12-08
+256,Lucas Cardoso,Fortaleza,CE,2023-07-17
+257,Matheus Barbosa,Niteroi,RJ,2024-01-15
+258,Eduarda Moura,Santos,SP,2022-03-13
+259,Mariana Santos,Canoas,RS,2025-05-24
+260,Olivia Oliveira,Canoas,RS,2025-03-21
+261,Isabela Ferreira,Vila Velha,ES,21/08/2022
+262,Diego Almeida,Anapolis,GO,2026-05-07
+263,Pedro Costa,Fortaleza,CE,2022-09-09
+264,Olivia Oliveira,Caucaia,CE,2026-07-18
+265,Lucas Oliveira,Vitoria,ES,2025-01-31
+266,Rafael Lima,Fortaleza,CE,2026-06-14
+267,Henrique Araujo,Juiz de Fora,MG,2022-02-23
+268,Eduarda Oliveira,Anapolis,GO,2022-05-15
+269,Nicolas Cardoso,Goiania,GO,23/03/2025
+270,Olivia Martins,Caruaru,PE,2022-09-20
+271,Felipe Pereira,Brasilia,DF,2024-06-05
+272,Eduarda Ribeiro,Goiania,GO,2022-12-04
+273,Renata Ribeiro,Canoas,RS,2022-06-11
+274,Aline Ribeiro,Uberlandia,MG,2025-06-12
+275,Vanessa Pereira,Brasilia,DF,2022-12-17
+276,Bruno Silva,Brasilia,DF,16/06/2022
+277,Gabriela Cardoso,Vila Velha,ES,2025-06-19
+278,Joao Araujo,Vila Velha,ES,2023-05-17
+279,Carla Santos,Recife,PE,2022-11-20
+280,Yuri Pereira,Canoas,RS,2023-10-03
+281,Eduarda Martins,Feira de Santana,BA,2024-11-20
+282,Isabela Moura,Macae,RJ,2023-05-23
+283,Nicolas Ferreira,Brasilia,DF,2022-11-24
+284,Enrique Lima,Maringa,PR,2024-10-17
+285,Ana Oliveira,Recife,,2024-03-16
+286,Lucas Santos,Brasilia,DF,2022-04-14
+287,Tiago Silva,Blumenau,SC,2022-08-09
+288,Lucas Santos,Feira de Santana,BA,31/03/2024
+289,Joao Oliveira,Anapolis,GO,2024-03-02
+290,Matheus Souza,Brasilia,DF,2022-09-21
+291,Lucas Pereira,Goiania,GO,2023-02-12
+292,Bruno Pereira,Ribeirao Preto,SP,2026-01-01
+293,Yuri Pereira,Juiz de Fora,MG,2023-11-03
+294,Melissa Ribeiro,Brasilia,DF,2025-04-30
+295,Vanessa Ribeiro,Fortaleza,CE,2024-08-30
+296,Vanessa Ribeiro,Vitoria da Conquista,BA,2026-06-20
+297,Yuri Araujo,Sorocaba,SP,2023-06-28
+298,Henrique Santos,Brasilia,DF,2025-04-10
+299,Matheus Ferreira,Uberlandia,MG,2022-03-06
+300,Olivia Gomes,Ribeirao Preto,SP,2024-05-07
+301,Enrique Araujo,Goiania,GO,2026-02-15
+302,Karina Araujo,Anapolis,GO,2024-12-12
+303,Karina Martins,Anapolis,GO,2025-10-16
+304,Pedro Costa,Brasilia,DF,2023-05-20
+305,Rafael Costa,Blumenau,SC,2025-11-14
+306,Melissa Almeida,Anapolis,GO,2023-08-13
+307,Lucas Pereira,Salvador,BA,18/08/2023
+308,Olivia Almeida,Canoas,RS,2026-03-11
+309,Rafael Almeida,Goiania,GO,2022-10-09
+310,Bruno Ferreira,Maringa,PR,2025-07-30
+311,Pedro Souza,Fortaleza,CE,31/02/2024
+312,Aline Araujo,Feira de Santana,BA,2024-09-04
+313,Joao Santos,Porto Alegre,RS,2026-04-24
+314,Nicolas Lima,Juiz de Fora,MG,2022-03-16
+315,Melissa Ribeiro,Belo Horizonte,MG,18/03/2022
+316,Joao Moura,Caxias do Sul,RS,2025-08-06
+317,Olivia Almeida,Anapolis,GO,2023-01-30
+318,Isabela Lima,Vitoria,ES,2022-01-29
+319,Yuri Barbosa,Belo Horizonte,MG,2024-05-25
+320,Eduarda Araujo,Juiz de Fora,MG,31/02/2024
+321,Olivia Almeida,Curitiba,PR,2023-11-07
+322,Aline Martins,Chapeco,SC,2025-11-19
+323,Felipe Barbosa,Blumenau,SC,2025-11-06
+324,Diego Ribeiro,Fortaleza,CE,2024-01-23
+325,Eduarda Moura,Caruaru,PE,2026-03-12
+326,Pedro Costa,Goiania,GO,2026-04-10
+327,Olivia Martins,Goiania,GO,2022-06-09
+328,Tiago Pereira,Brasilia,DF,2022-12-03
+329,Gabriela Araujo,Vitoria,,2022-07-06
+330,Eduarda Cardoso,Caruaru,PE,2024-07-24
+331,Melissa Silva,Joinville,SC,31/02/2024
+332,Carla Santos,Brasilia,DF,2024-05-17
+333,Pedro Santos,Macae,RJ,2023-08-11
+334,Mariana Moura,Caxias do Sul,RS,2024-02-13
+335,Lucas Souza,Vitoria,ES,2023-01-01
+336,Henrique Silva,Caucaia,CE,29/03/2026
+337,Mariana Ferreira,Goiania,GO,2023-05-22
+338,Enrique Souza,Fortaleza,CE,2022-03-07
+339,Gabriela Oliveira,Curitiba,,2022-07-26
+340,Melissa Santos,Curitiba,PR,2024-04-03
+341,Renata Ribeiro,Contagem,MG,2023-04-25
+342,Yuri Gomes,Brasilia,DF,2023-05-01
+343,Joao Almeida,Vitoria da Conquista,BA,2022-05-05
+344,Aline Cardoso,Juiz de Fora,MG,2025-02-12
+345,Karina Cardoso,Anapolis,GO,2024-04-16
+346,Henrique Ribeiro,Curitiba,PR,2025-12-20
+347,Nicolas Cardoso,Anapolis,GO,2025-02-15
+348,Karina Oliveira,Londrina,PR,2024-07-10
+349,Isabela Barbosa,Sao Paulo,SP,2025-10-11
+350,Enrique Costa,Maringa,PR,2024-09-08
+351,Gabriela Costa,Ribeirao Preto,SP,2026-02-27
+352,Rafael Costa,Maringa,PR,2024-03-23
+353,Olivia Martins,Feira de Santana,BA,2023-09-24
+354,Diego Araujo,Olinda,PE,2026-04-09
+355,Nicolas Santos,Porto Alegre,RS,2025-02-26
+356,Tiago Cardoso,Chapeco,SC,2023-08-28
+357,Henrique Araujo,Brasilia,DF,2025-02-01
+358,Melissa Araujo,Recife,PE,2024-08-01
+359,Melissa Araujo,Belo Horizonte,MG,2023-01-12
+360,Bruno Oliveira,Goiania,GO,31/02/2024
+361,Henrique Oliveira,Vila Velha,ES,2025-12-19
+362,Bruno Araujo,Pelotas,RS,31/02/2024
+363,Ana Almeida,Ribeirao Preto,SP,2025-01-02
+364,Diego Souza,Betim,MG,2024-12-09
+365,Lucas Almeida,Chapeco,SC,2026-06-17
+366,Vanessa Ferreira,Recife,PE,2025-11-28
+367,Aline Santos,Vila Velha,ES,2022-07-11
+368,Aline Silva,Ribeirao Preto,SP,2025-12-10
+369,Karina Souza,Vila Velha,ES,2024-12-17
+370,Bruno Oliveira,Florianopolis,SC,2025-11-02
+371,Karina Silva,Juiz de Fora,MG,2023-03-01
+372,Joao Lima,Macae,RJ,2025-02-28
+373,Tiago Gomes,Vitoria,ES,2024-02-26
+374,Melissa Martins,Goiania,GO,2022-04-20
+375,Yuri Barbosa,Pelotas,RS,2026-05-04
+376,Henrique Martins,Caruaru,PE,2025-02-06
+377,Matheus Barbosa,Brasilia,DF,2022-06-25
+378,Carla Oliveira,Fortaleza,CE,2023-07-03
+379,Mariana Gomes,Caucaia,CE,31/02/2024
+380,Lucas Almeida,Olinda,PE,2022-07-29
+381,Tiago Cardoso,Goiania,GO,31/07/2022
+382,Yuri Gomes,Brasilia,DF,28/02/2024
+383,Tiago Ferreira,Fortaleza,CE,2025-03-17
+384,Isabela Ribeiro,Juiz de Fora,MG,2023-07-04
+385,Nicolas Ribeiro,Joinville,SC,2024-09-18
+386,Aline Araujo,Fortaleza,CE,2025-05-01
+387,Ana Barbosa,Blumenau,SC,2023-11-12
+388,Karina Cardoso,Caruaru,,2026-07-29
+389,Joao Gomes,Contagem,MG,2025-05-20
+390,Mariana Gomes,Betim,MG,2023-08-20
+391,Karina Barbosa,Curitiba,PR,2023-07-29
+392,Gabriela Lima,Brasilia,DF,2025-10-28
+393,Gabriela Moura,Caucaia,CE,2026-06-22
+394,Pedro Pereira,Vitoria,ES,2025-07-21
+395,Nicolas Barbosa,Caucaia,CE,2022-06-01
+396,Renata Cardoso,Goiania,GO,18/01/2025
+397,Enrique Ferreira,Volta Redonda,RJ,2025-09-08
+398,Vanessa Barbosa,Sao Paulo,SP,2026-03-22
+399,Diego Almeida,Sorocaba,SP,2023-03-31
+400,Vanessa Ferreira,Fortaleza,CE,2024-07-01
+401,Ana Araujo,Porto Alegre,RS,2022-08-03
+402,Melissa Pereira,Niteroi,RJ,2023-12-15
+403,Pedro Martins,Anapolis,GO,2024-09-02
+404,Carla Ribeiro,Canoas,RS,2022-04-02
+405,Diego Lima,Vitoria,ES,2026-02-25
+406,Tiago Cardoso,Caxias do Sul,RS,2024-08-04
+407,Aline Cardoso,Uberlandia,MG,21/03/2024
+408,Vanessa Cardoso,Olinda,PE,07/03/2024
+409,Carla Souza,Caucaia,CE,2026-06-26
+410,Olivia Souza,Maringa,PR,2023-06-22
+411,Mariana Barbosa,Brasilia,DF,2025-04-17
+412,Felipe Ribeiro,Brasilia,DF,2025-06-12
+413,Henrique Ribeiro,Volta Redonda,,2022-08-28
+414,Nicolas Pereira,Vitoria da Conquista,BA,2025-03-23
+415,Rafael Lima,Goiania,GO,2025-02-10
+416,Olivia Santos,Caxias do Sul,RS,2024-01-06
+417,Tiago Araujo,Feira de Santana,BA,2024-04-17
+418,Felipe Oliveira,Olinda,PE,03/03/2025
+419,Isabela Ferreira,Sorocaba,SP,2025-01-06
+420,Enrique Araujo,Caucaia,CE,2025-01-30
+421,Lucas Santos,Anapolis,GO,2026-04-06
+422,Melissa Ferreira,Petropolis,RJ,2023-09-02
+423,Carla Moura,Canoas,RS,2022-08-29
+424,Yuri Cardoso,Fortaleza,CE,2022-12-06
+425,Vanessa Martins,Santos,SP,2024-12-26
+426,Joao Ribeiro,Fortaleza,CE,2025-03-18
+427,Enrique Cardoso,Uberlandia,MG,2022-05-02
+428,Eduarda Ferreira,Caucaia,CE,2022-10-27
+429,Eduarda Almeida,Caruaru,PE,2025-07-09
+430,Mariana Almeida,Macae,RJ,2025-11-23
+431,Vanessa Silva,Pelotas,RS,2026-05-05
+432,Matheus Martins,Vila Velha,ES,2022-05-10
+433,Pedro Almeida,Londrina,PR,2023-10-24
+434,Pedro Gomes,Brasilia,DF,2025-10-29
+435,Diego Lima,Ribeirao Preto,SP,2024-06-22
+436,Rafael Pereira,Maringa,PR,2025-08-24
+437,Aline Martins,Niteroi,RJ,2023-05-28
+438,Mariana Ribeiro,Sao Paulo,SP,2026-01-26
+439,Diego Silva,Fortaleza,CE,2023-03-14
+440,Matheus Moura,Goiania,GO,20/01/2022
+441,Rafael Pereira,Vitoria da Conquista,BA,05/09/2024
+442,Diego Gomes,Niteroi,RJ,2024-01-23
+443,Matheus Pereira,Vitoria,ES,31/02/2024
+444,Lucas Costa,Caruaru,PE,2025-07-10
+445,Olivia Costa,Vitoria,ES,2022-06-27
+446,Melissa Barbosa,Brasilia,DF,2023-12-21
+447,Isabela Oliveira,Maringa,PR,2023-05-24
+448,Ana Ribeiro,Caucaia,CE,2023-02-25
+449,Aline Santos,Chapeco,SC,2026-05-25
+450,Diego Ferreira,Salvador,BA,2024-10-20
+451,Karina Pereira,Canoas,RS,2024-03-03
+452,Matheus Lima,Goiania,GO,2026-04-12
+453,Vanessa Oliveira,Sao Paulo,SP,2022-01-29
+454,Renata Ribeiro,Feira de Santana,BA,2025-07-11
+455,  MARIANA OLIVEIRA  ,Caucaia,CE,2025-08-04
+456,Joao Oliveira,Niteroi,RJ,2024-11-13
+457,Karina Barbosa,Goiania,GO,2025-04-16
+458,Rafael Cardoso,Joinville,SC,2026-02-03
+459,  NICOLAS SOUZA  ,Niteroi,RJ,2024-07-17
+460,Ana Pereira,Petropolis,RJ,07/12/2025
+461,Renata Almeida,Anapolis,GO,2022-12-08
+462,Diego Silva,Fortaleza,CE,2023-11-18
+463,Rafael Oliveira,Chapeco,SC,2024-10-13
+464,Felipe Martins,Brasilia,DF,2022-11-19
+465,Melissa Silva,Curitiba,PR,31/02/2024
+466,Lucas Barbosa,Recife,PE,2022-11-04
+467,Rafael Cardoso,Anapolis,GO,2023-04-05
+468,Carla Martins,Joinville,SC,2022-09-02
+469,Renata Santos,Maringa,PR,01/04/2024
+470,Karina Oliveira,Blumenau,SC,2025-02-06
+471,  JOAO FERREIRA  ,Brasilia,DF,2024-08-08
+472,Tiago Ferreira,Fortaleza,CE,05/11/2022
+473,Lucas Silva,Anapolis,GO,18/11/2023
+474,Gabriela Ferreira,Niteroi,RJ,2024-05-09
+475,Isabela Oliveira,Caucaia,CE,2022-03-31
+476,Lucas Moura,Fortaleza,CE,2026-03-12
+477,Mariana Oliveira,Vitoria,ES,2025-04-27
+478,Joao Almeida,Maringa,PR,2023-10-08
+479,Olivia Almeida,Porto Alegre,RS,24/04/2023
+480,Diego Lima,Betim,MG,2024-07-09
+481,Enrique Costa,Porto Alegre,RS,2024-07-14
+482,Felipe Ribeiro,Petropolis,RJ,2025-12-14
+483,Carla Ferreira,Contagem,MG,2023-12-30
+484,Felipe Silva,Joinville,SC,2024-04-08
+485,Olivia Souza,Rio de Janeiro,RJ,2026-07-05
+486,Eduarda Costa,Curitiba,PR,2024-03-31
+487,Vanessa Almeida,Brasilia,DF,23/07/2026
+488,Olivia Pereira,Vila Velha,ES,2022-07-08
+489,Bruno Moura,Macae,RJ,2022-04-14
+490,Ana Barbosa,Recife,PE,2025-10-31
+491,Isabela Moura,Joinville,SC,01/11/2022
+492,Joao Araujo,Vitoria,ES,2024-04-23
+493,Mariana Pereira,Joinville,SC,2024-05-08
+494,Tiago Silva,Vila Velha,ES,2024-02-23
+495,Vanessa Gomes,Caxias do Sul,RS,2024-03-06
+496,Enrique Almeida,Santos,SP,2022-04-30
+497,Henrique Lima,Brasilia,DF,2022-07-25
+498,Vanessa Barbosa,Londrina,PR,2023-12-28
+499,Henrique Gomes,Betim,MG,2026-07-10
+500,Rafael Martins,Campinas,SP,2025-03-08
+501,Tiago Ribeiro,Recife,PE,2022-12-26
+502,Henrique Silva,Brasilia,DF,2024-12-14
+503,Karina Lima,Belo Horizonte,MG,2026-07-02
+504,Vanessa Pereira,Contagem,,2026-05-05
+505,Lucas Barbosa,Niteroi,RJ,2025-04-15
+506,Melissa Cardoso,Contagem,MG,2026-06-10
+507,Rafael Martins,Juiz de Fora,MG,2023-04-03
+508,Melissa Ribeiro,Chapeco,SC,31/02/2024
+509,Bruno Lima,Brasilia,DF,2025-05-18
+510,Vanessa Souza,Vitoria,ES,2024-10-13
+511,  KARINA LIMA  ,Canoas,RS,2025-07-26
+512,Ana Almeida,Olinda,PE,2023-03-06
+513,Melissa Silva,Niteroi,RJ,2022-04-09
+514,Pedro Barbosa,Feira de Santana,BA,2023-12-21
+515,Aline Ferreira,Brasilia,DF,2022-11-30
+516,Ana Gomes,Joinville,SC,2023-06-19
+517,Felipe Oliveira,Feira de Santana,BA,2025-01-25
+518,Yuri Araujo,Brasilia,DF,13/12/2025
+519,Nicolas Lima,Brasilia,DF,2022-04-20
+520,Rafael Almeida,Salvador,,2025-09-14
+521,Vanessa Araujo,Salvador,BA,31/02/2024
+522,Matheus Araujo,Blumenau,SC,2023-02-13
+523,Pedro Souza,Petropolis,RJ,2023-09-24
+524,Aline Barbosa,Niteroi,RJ,2023-01-14
+525,Bruno Almeida,Olinda,PE,2024-06-19
+526,Bruno Pereira,Brasilia,DF,2026-03-21
+527,Nicolas Ferreira,Anapolis,GO,07/02/2025
+528,Matheus Araujo,Goiania,GO,2025-03-18
+529,Rafael Santos,Vitoria da Conquista,BA,2024-10-25
+530,Yuri Pereira,Vitoria,ES,2022-09-04
+531,Gabriela Pereira,Cascavel,PR,2022-03-29
+532,Aline Pereira,Curitiba,PR,2025-05-03
+533,Mariana Barbosa,Macae,RJ,2025-02-04
+534,Rafael Cardoso,Sorocaba,SP,2022-08-19
+535,Enrique Souza,Brasilia,DF,2022-08-05
+536,Lucas Cardoso,Anapolis,GO,2023-06-25
+537,Felipe Almeida,Ribeirao Preto,SP,2024-04-05
+538,Mariana Gomes,Santos,SP,2025-11-15
+539,Ana Gomes,Pelotas,RS,2026-06-14
+540,Matheus Souza,Caucaia,CE,2023-04-12
+541,Isabela Cardoso,Caxias do Sul,RS,2025-05-23
+542,Melissa Araujo,Salvador,BA,2026-04-05
+543,Felipe Oliveira,Goiania,GO,2023-09-30
+544,Gabriela Costa,Contagem,MG,2022-04-29
+545,Gabriela Almeida,Fortaleza,CE,2024-01-25
+546,Ana Ferreira,Vila Velha,ES,2024-02-02
+547,Tiago Martins,Brasilia,DF,2023-12-07
+548,Ana Barbosa,Joinville,SC,2022-04-12
+549,Aline Ferreira,Curitiba,PR,2025-10-19
+550,Ana Araujo,Vitoria,ES,2022-09-28
+551,Isabela Ribeiro,Cascavel,PR,2025-12-30
+552,Lucas Moura,Vitoria da Conquista,BA,2023-06-01
+553,Mariana Souza,Brasilia,DF,2022-01-16
+554,Aline Ribeiro,Anapolis,GO,2023-09-04
+555,Aline Gomes,Blumenau,SC,2023-07-22
+556,Eduarda Ferreira,Cascavel,PR,2022-04-27
+557,Karina Pereira,Vila Velha,ES,17/01/2026
+558,Nicolas Barbosa,Joinville,SC,2024-03-06
+559,Melissa Ferreira,Canoas,RS,2025-11-06
+560,Joao Lima,Goiania,GO,2025-09-08
+561,Eduarda Almeida,Recife,PE,2026-01-25
+562,Karina Oliveira,Vila Velha,ES,2023-04-01
+563,Karina Martins,Salvador,BA,2023-06-18
+564,Bruno Oliveira,Caruaru,,2024-08-25
+565,Renata Ribeiro,Salvador,BA,26/04/2024
+566,Karina Cardoso,Londrina,PR,2025-03-12
+567,Rafael Lima,Caxias do Sul,RS,2026-05-15
+568,Aline Santos,Caxias do Sul,RS,2022-01-10
+569,Enrique Lima,Brasilia,DF,2024-09-29
+570,Nicolas Cardoso,Brasilia,DF,2024-04-06
+571,Tiago Costa,Santos,SP,31/02/2024
+572,Gabriela Silva,Goiania,GO,17/10/2025
+573,Lucas Ribeiro,Caucaia,CE,2022-09-22
+574,Carla Santos,Betim,MG,2023-09-03
+575,Renata Gomes,Brasilia,DF,2024-06-07
+576,Lucas Costa,Olinda,PE,2022-12-04
+577,Henrique Ferreira,Sao Paulo,SP,2026-01-29
+578,Renata Lima,Brasilia,DF,2022-09-10
+579,Aline Almeida,Salvador,BA,2026-04-29
+580,Diego Silva,Vila Velha,ES,2022-04-09
+581,Tiago Almeida,Rio de Janeiro,RJ,2024-08-29
+582,Nicolas Souza,Joinville,SC,2025-09-18
+583,Diego Souza,Salvador,BA,2023-08-02
+584,Gabriela Almeida,Brasilia,DF,2024-12-07
+585,Felipe Santos,Chapeco,SC,2025-01-27
+586,Henrique Silva,Pelotas,RS,2022-01-27
+587,  CARLA OLIVEIRA  ,Uberlandia,MG,2026-01-21
+588,Joao Almeida,Recife,PE,08/08/2024
+589,Lucas Gomes,Florianopolis,SC,2024-05-22
+590,Eduarda Lima,Sorocaba,SP,2023-11-05
+591,Melissa Oliveira,Chapeco,SC,2024-02-03
+592,Olivia Almeida,Feira de Santana,BA,2024-02-29
+593,Felipe Souza,Vitoria,ES,2022-09-29
+594,Nicolas Araujo,Volta Redonda,RJ,2026-07-02
+595,Enrique Martins,Vitoria da Conquista,BA,06/06/2025
+596,Pedro Araujo,Belo Horizonte,MG,2022-08-20
+597,Aline Gomes,Joinville,SC,2022-01-26
+598,Karina Souza,Vila Velha,ES,2024-06-05
+599,Matheus Barbosa,Vitoria,ES,2022-11-01
+600,Aline Lima,Campinas,SP,2024-11-01
+447,Isabela Oliveira,Maringa,PR,2023-05-24
+405,Diego Lima,Vitoria,ES,2026-02-25
+510,Vanessa Souza,Vitoria,ES,2024-10-13
+456,Joao Oliveira,Niteroi,RJ,2024-11-13
+202,Gabriela Ribeiro,Santos,SP,2023-03-09
+24,Bruno Ferreira,Cascavel,PR,2025-03-07
+416,Olivia Santos,Caxias do Sul,RS,2024-01-06
+549,Aline Ferreira,Curitiba,PR,2025-10-19
+67,Mariana Ribeiro,Pelotas,RS,2025-02-09
+166,Melissa Almeida,Vila Velha,ES,2025-04-12

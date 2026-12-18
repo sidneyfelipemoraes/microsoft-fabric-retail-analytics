@@ -1,0 +1,253 @@
+{
+    "name": "PL_RETAIL_DAILY",
+    "objectId": "d583d231-b097-4584-b465-3475ee21babe",
+    "properties": {
+        "activities": [
+            {
+                "name": "NB_BRONZE_INGESTION",
+                "type": "TridentNotebook",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "notebookId": "38462465-2007-4184-a039-d8a1b7df0912",
+                    "workspaceId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66"
+                }
+            },
+            {
+                "name": "NB_SILVER_TRANSFORMATION",
+                "type": "TridentNotebook",
+                "dependsOn": [
+                    {
+                        "activity": "NB_BRONZE_INGESTION",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "notebookId": "8e055df6-dd25-4ed5-947a-c65241f2c139",
+                    "workspaceId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66"
+                }
+            },
+            {
+                "name": "SQL_GOLD_WAREHOUSE",
+                "type": "Script",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [
+                    {
+                        "activity": "NB_SILVER_TRANSFORMATION",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "linkedService": {
+                    "name": "WH_RETAIL_ANALYTICS",
+                    "properties": {
+                        "annotations": [],
+                        "type": "DataWarehouse",
+                        "typeProperties": {
+                            "endpoint": "fjkz2yqo7s7elm5th2jh4helbm-ura7euxuupje5lvuujvvfrx6my.datawarehouse.fabric.microsoft.com",
+                            "artifactId": "cb8e5b73-f5b6-420e-8c2d-98451b13a00e",
+                            "workspaceId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66"
+                        }
+                    }
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query"
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "02:00:00"
+                }
+            },
+            {
+                "name": "SQL_GOLD_VALIDATION",
+                "type": "Script",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [
+                    {
+                        "activity": "SQL_GOLD_WAREHOUSE",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "linkedService": {
+                    "name": "WH_RETAIL_ANALYTICS",
+                    "properties": {
+                        "annotations": [],
+                        "type": "DataWarehouse",
+                        "typeProperties": {
+                            "endpoint": "fjkz2yqo7s7elm5th2jh4helbm-ura7euxuupje5lvuujvvfrx6my.datawarehouse.fabric.microsoft.com",
+                            "artifactId": "cb8e5b73-f5b6-420e-8c2d-98451b13a00e",
+                            "workspaceId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66"
+                        }
+                    }
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query"
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "02:00:00"
+                }
+            },
+            {
+                "name": "POWERBI_SEMANTIC_REFRESH",
+                "type": "PBISemanticModelRefresh",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Failed",
+                "dependsOn": [
+                    {
+                        "activity": "SQL_EXECUTION_AUDIT",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "method": "POST",
+                    "operationType": "SemanticModelRefresh",
+                    "groupId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66",
+                    "waitOnCompletion": true,
+                    "commitMode": "Transactional"
+                }
+            },
+            {
+                "name": "NOTIFY_PIPELINE_FAILURE",
+                "type": "Office365Email",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [
+                    {
+                        "activity": "NB_SILVER_TRANSFORMATION",
+                        "dependencyConditions": [
+                            "Failed"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                }
+            },
+            {
+                "name": "PIPELINE_FAILURE",
+                "type": "Fail",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [
+                    {
+                        "activity": "NOTIFY_PIPELINE_FAILURE",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    },
+                    {
+                        "activity": "SQL_GOLD_WAREHOUSE",
+                        "dependencyConditions": [
+                            "Failed"
+                        ]
+                    },
+                    {
+                        "activity": "SQL_GOLD_VALIDATION",
+                        "dependencyConditions": [
+                            "Failed"
+                        ]
+                    },
+                    {
+                        "activity": "POWERBI_SEMANTIC_REFRESH",
+                        "dependencyConditions": [
+                            "Failed"
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "SQL_EXECUTION_AUDIT",
+                "type": "Script",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [
+                    {
+                        "activity": "SQL_GOLD_VALIDATION",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "linkedService": {
+                    "name": "WH_RETAIL_ANALYTICS",
+                    "properties": {
+                        "annotations": [],
+                        "type": "DataWarehouse",
+                        "typeProperties": {
+                            "endpoint": "fjkz2yqo7s7elm5th2jh4helbm-ura7euxuupje5lvuujvvfrx6my.datawarehouse.fabric.microsoft.com",
+                            "artifactId": "cb8e5b73-f5b6-420e-8c2d-98451b13a00e",
+                            "workspaceId": "52f241a4-a3f4-4ed2-aeb4-a26b52c6fe66"
+                        }
+                    }
+                },
+                "typeProperties": {
+                    "scripts": [
+                        {
+                            "type": "Query"
+                        }
+                    ],
+                    "scriptBlockExecutionTimeout": "02:00:00"
+                }
+            }
+        ],
+        "lastModifiedByObjectId": "15342703-ab8a-4844-940e-a59bd2831e5b",
+        "lastPublishTime": "2026-12-17T23:50:27Z"
+    }
+}
